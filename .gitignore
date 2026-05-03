@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.playwright/
+watchlist.json
+seen_items.json
+prices.json
+CLAUDE.md
+/docs
+.pytest_cache
